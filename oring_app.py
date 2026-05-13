@@ -3,7 +3,7 @@ import streamlit as st
 # --- OPSÆTNING AF SIDEN ---
 st.set_page_config(page_title="M-Seals O-ring Beregner", page_icon="🔧")
 
-st.title("--- O-RING CALCULATOR ---")
+st.title("---- O-RING CALCULATOR ----")
 st.caption("Baseret på M-Seals standarder for rilledesign")
 
 # --- DATA: Standard snittykkelser (d2) ---
